@@ -1,0 +1,10 @@
+{
+  "name": "My Planner — 기록 관리",
+  "short_name": "My Planner",
+  "description": "메모를 자동으로 분류하는 개인 기록 허브",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f4f5",
+  "theme_color": "#18181b",
+  "lang": "ko"
+}
